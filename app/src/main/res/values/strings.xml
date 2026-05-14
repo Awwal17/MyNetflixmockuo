@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="select_bill_type">SELECT BILL TYPE</string>
+    <string name="select_all_bill">SELECT ALL BILL</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="hidden_balance">**********</string>
+    <string name="toggle_visibility">Toggle visibility</string>
+    <string name="next">Next</string>
+    <string name="no_bill_number"><u>No Bill Number? Generate</u></string>
+    <string name="enter_bill_refrence_number">ENTER BILL REFRENCE NUMBER</string>
+    <string name="bill_refrence">BILL REFRENCE</string>
+    <string name="marvel_studios">MARVEL STUDIOS</string>
+    <string name="login">login</string>
+    <string name="watch_live">watch_live</string>
+    <string name="all_superheroes_in_a_place">ALL SUPERHEROES IN A PLACE</string>
+    <string name="home_of_heroes_and_villians">Home of Heroes and Villians</string>
+    <string name="user_name">User name</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="remember_me_linearlayout"><![CDATA[Remember me/> </LinearLayout>]]></string>
+    <string name="remember_me">remember me</string>
+    <string name="forgot">Forgot</string>
+    <string name="new_to_netflix_sign_up_now">New to Netflix?Sign up now</string>
+    <string name="todolist">TodoList</string>
+    <string name="my_neighbors">My Neighbors</string>
+    <string name="_23_years_old">23 Years Old</string>
+    <string name="jake">Jake</string>
+    <string name="architect">Architect</string>
+    <string name="ethnicity_mexican">Ethnicity:mexican</string>
+    <string name="enter_10_digits_account_number">Enter 10 digits Account Number</string>
+    <string name="proceed">Proceed</string>
+    <string name="select_bank">Select Bank</string>
+    <string name="new_">New to Netflix? Sign up now</string>
+    <string name="trending_now">Trending Now</string>
+    <string name="logout">Logout</string>
+
+</resources>

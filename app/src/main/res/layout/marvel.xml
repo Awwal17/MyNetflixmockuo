@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical">
+
+
+    <ImageView
+        android:id="@+id/heroBanner"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/superheroes" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="100dp"
+        android:clickable="true"
+        android:background="@drawable/hover_background"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="50dp"
+        android:focusable="true"
+        android:shadowColor="#FF0000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="2" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="Welcome to the Marvel Universe"
+        android:textSize="20sp"
+        android:textColor="#FF0000"
+        android:layout_marginTop="5dp"/>
+
+
+    <Button
+        android:id="@+id/WatchLive"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Explore the Spider-Verse 🕷️"
+        android:backgroundTint="#FF0000"
+        android:textColor="@color/black"
+        android:layout_marginTop="30dp"
+        android:layout_marginHorizontal="20dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/Login"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Join the Team ▶"
+        android:padding="12dp"
+        android:backgroundTint="#FF0000"
+        android:textColor="@color/black"
+        android:layout_marginHorizontal="20dp"/>
+
+
+
+
+</LinearLayout>

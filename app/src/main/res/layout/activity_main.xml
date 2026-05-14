@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="0dp"
+    android:layout_margin="0dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/selectBillType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_bill_type"
+        android:gravity="center"
+        android:textSize="20sp"
+        android:paddingVertical="12dp"
+        android:textColor="@color/white"
+        android:background="#001F3F"
+        android:paddingHorizontal="20dp"
+        app:drawableLeftCompat="@drawable/baseline_arrow_back_24" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:text="@string/select_all_bill"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="20dp"
+        android:background="@drawable/text_background_curve"
+        android:paddingVertical="10dp"
+        android:text="@string/select_bill_type"
+        android:paddingHorizontal="16dp"
+        android:textSize="15sp"
+        app:drawableEndCompat="@drawable/baseline_arrow_drop_down_24" />
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/wallet_balance_background_curve"
+        android:layout_marginTop="15dp"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="5dp"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/wallet_balance"
+            android:textColor="#1655C0"
+            android:textSize="17sp" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/hidden_balance"
+                android:textColor="#000000"
+                android:textSize="17sp" />
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/baseline_visibility_off_24"
+                android:contentDescription="@string/toggle_visibility" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_gravity="center"
+        android:backgroundTint="#3185F3"
+        android:text="@string/next" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/no_bill_number"
+        android:layout_gravity="center_horizontal"
+        android:textSize="15sp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginTop="7dp"/>
+</LinearLayout>
